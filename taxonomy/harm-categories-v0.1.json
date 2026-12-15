@@ -1,0 +1,157 @@
+{
+  "name": "Community AI and Neurotechnology Harm Categories",
+  "version": "0.1.0",
+  "status": "draft",
+  "date": "2026-12-14",
+  "author": "Monja Jannet",
+  "license": "CC-BY-4.0",
+  "description": "Draft extension to the OECD AI incident harm types, adding categories that current trackers do not have, and context fields that record who reports and how. To be co-designed and tested with communities and Fundación Kamanau. Not final.",
+  "builds_on": [
+    {
+      "name": "OECD Common Reporting Framework for AI Incidents",
+      "year": 2025,
+      "url": "https://www.oecd.org/en/publications/towards-a-common-reporting-framework-for-ai-incidents_f326d4ac-en.html"
+    },
+    {
+      "name": "OECD AI Incidents Monitor (AIM)",
+      "url": "https://oecd.ai/en/incidents-methodology"
+    },
+    {
+      "name": "AI Incident Database, CSETv1 taxonomy",
+      "url": "https://incidentdatabase.ai/taxonomy/csetv1/"
+    }
+  ],
+  "oecd_harm_types": [
+    "physical",
+    "psychological",
+    "economic_property",
+    "reputational",
+    "human_or_fundamental_rights",
+    "public_interest",
+    "environmental"
+  ],
+  "categories": [
+    {
+      "id": "LANG-01",
+      "name": "AI mistranslation with rights impact",
+      "name_es": "Error de traducción automática que afecta derechos",
+      "group": "language",
+      "status": "new",
+      "description": "An AI translation error changes the meaning of health, legal, asylum, benefits or consent information, and a person is harmed.",
+      "example": {
+        "type": "documented",
+        "text": "AI translation errors in Afghan asylum applications in the US.",
+        "sources": [
+          "https://oecd.ai/en/incidents/2023-09-18-13f7",
+          "https://incidentdatabase.ai/cite/532/"
+        ]
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights", "physical", "economic_property"]
+    },
+    {
+      "id": "LANG-02",
+      "name": "Language exclusion",
+      "name_es": "Exclusión por idioma",
+      "group": "language",
+      "status": "new",
+      "description": "A service uses AI that does not work in the person's language or language variety, so they cannot use the service or be understood.",
+      "example": {
+        "type": "illustrative",
+        "text": "A health line's voice bot cannot understand Spanish spoken with a strong Mapudungun influence and ends the call."
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights", "public_interest"]
+    },
+    {
+      "id": "LANG-03",
+      "name": "Misrepresentation of an Indigenous language or culture",
+      "name_es": "Tergiversación de una lengua o cultura indígena",
+      "group": "language",
+      "status": "new",
+      "description": "AI produces false text, speech or images that it presents as an Indigenous language or tradition.",
+      "example": {
+        "type": "illustrative",
+        "text": "A chatbot invents a 'Mapudungun' text that a school then uses as teaching material."
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights", "public_interest", "reputational"]
+    },
+    {
+      "id": "NEURO-01",
+      "name": "Neural data collected or kept without valid consent",
+      "name_es": "Datos neuronales recogidos o conservados sin consentimiento válido",
+      "group": "neurotechnology",
+      "status": "new",
+      "description": "Brain or nervous-system data is collected, kept, shared or reused without free and informed consent.",
+      "example": {
+        "type": "documented",
+        "text": "Chilean Supreme Court orders a company to delete a user's brain data (Emotiv case, 2023).",
+        "sources": ["https://oecd.ai/en/incidents/2023-09-12-104e"]
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights"],
+      "note": "To be defined together with Fundación Kamanau, which leads on neurorights."
+    },
+    {
+      "id": "NEURO-02",
+      "name": "Mental states inferred without consent",
+      "name_es": "Inferencia de estados mentales sin consentimiento",
+      "group": "neurotechnology",
+      "status": "new",
+      "description": "Neural, biometric or behavioural data is used to infer attention, emotions or intentions, and the result is used to decide about a person.",
+      "example": {
+        "type": "illustrative",
+        "text": "A school tracks pupils' 'attention' with a headset and uses the scores in assessment."
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights", "psychological"],
+      "note": "To be defined together with Fundación Kamanau, which leads on neurorights."
+    },
+    {
+      "id": "CHILD-01",
+      "name": "Manipulation or sexualised content aimed at a minor",
+      "name_es": "Manipulación o contenido sexualizado dirigido a menores",
+      "group": "children",
+      "status": "refines_existing",
+      "description": "An AI system encourages self-harm, creates emotional dependence or exposes a minor to sexual content.",
+      "example": {
+        "type": "documented",
+        "text": "Companion chatbots exposing minors to sexual content and harmful interactions.",
+        "sources": ["https://oecd.ai/en/incidents/2025-09-03-634a"]
+      },
+      "maps_to_oecd_harm_types": ["psychological", "physical", "human_or_fundamental_rights"],
+      "note": "OECD AIM already tags 'Children' as an affected stakeholder; this adds a child-specific harm type."
+    },
+    {
+      "id": "CHILD-02",
+      "name": "Profiling of children in education or welfare",
+      "name_es": "Perfilamiento de niñas, niños y adolescentes en educación o protección social",
+      "group": "children",
+      "status": "refines_existing",
+      "description": "A child's data is used to score, rank or flag them, with effects on schooling or family services.",
+      "example": {
+        "type": "illustrative",
+        "text": "A risk score flags a family to social services based on school absence data."
+      },
+      "maps_to_oecd_harm_types": ["human_or_fundamental_rights", "psychological"]
+    }
+  ],
+  "context_fields": [
+    {
+      "id": "ai_involvement",
+      "description": "How sure the reporter is that AI was involved. Reviewers update it after checking.",
+      "values": ["confirmed", "suspected", "unknown"]
+    },
+    {
+      "id": "report_language",
+      "description": "Language the report was made in, as an ISO 639-3 code where one exists (e.g. spa, arn for Mapudungun, mam, kek for Q'eqchi').",
+      "type": "string"
+    },
+    {
+      "id": "report_channel",
+      "description": "How the report was made.",
+      "values": ["written", "voice", "intermediary"]
+    },
+    {
+      "id": "underreported_group",
+      "description": "Whether the affected person belongs to a group that news-based trackers rarely cover. Optional and self-declared.",
+      "values": ["indigenous_community", "child_or_adolescent", "low_literacy", "migrant", "other", "not_stated"]
+    }
+  ]
+}
