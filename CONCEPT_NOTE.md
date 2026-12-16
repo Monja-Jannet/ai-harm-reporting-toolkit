@@ -57,12 +57,12 @@ The neurotechnology categories will be defined together with Kamanau, which lead
 
 ## 4. Twelve-month plan
 
-| Quarter | What happens | Output ("done" for this quarter) |
+| Quarter | What happens | Output |
 |---|---|---|
-| **Q1** Jun–Aug 2027 | Co-design with Kamanau. Interviews and workshops with community intermediaries in Chile on reporting barriers. Hire a freelance developer. Write the data protection plan. | Harm classification v0.5; requirements for the form; data protection plan |
-| **Q2** Sep–Nov 2027 | Build the reporting form: anonymous, plain language, voice option, intermediary mode. Map the fields to the OECD framework. | Working prototype in Spanish; OECD mapping v1 |
-| **Q3** Dec 2027–Feb 2028 | Pilot in Chile with Kamanau and paid intermediaries. Review and classify the first reports; improve the form and categories. | Pilot report: number of reports, share via voice or intermediary, share with suspected AI involvement, time to review |
-| **Q4** Mar–May 2028 | Public release. Write the guides. Prepare adaptation for Guatemala (Mayan languages) with local partners. | Toolkit v1.0, classification v1.0 and guides under open licences; adoption plan for Guatemala |
+| **Q1** Jun–Aug 2027 | Map documented AI and neurotechnology harms in Chile and why so few reach trackers such as the OECD AI Incidents Monitor. Gather first cases with Kamanau. Build partnerships with 2–3 community groups and intermediaries. Write the data protection plan. | Open baseline report; first set of cases; data protection plan reviewed by Kamanau |
+| **Q2** Sep–Nov 2027 | Interviews and workshops with community intermediaries on which harms matter most. Hire a freelance developer, who builds a first prototype. | Harm classification (adding AI mistranslation, neural data and child-specific harm types); classification guide; prototype |
+| **Q3** Dec 2027–Feb 2028 | Co-design and test the reporting form with community partners: anonymous, plain language, voice option, Indigenous languages, intermediary mode. | Reporting form built into the prototype |
+| **Q4** Mar–May 2028 | Pilot in Chile with the first real reports; refine the classification. Map the fields to the OECD framework. Public release, guides, and training for Kamanau staff. Plan adaptation for other Latin American countries. | Pilot report; OECD-compatible export; Toolkit (form, classification, OECD export and guides) under open licences; extension plan |
 
 **Picture of done (May 2028):** an open, documented toolkit that Kamanau uses in Chile, with a tested classification, a reviewed set of pilot reports, an export to the OECD format, and a second organisation ready to adopt it.
 
