@@ -30,4 +30,4 @@ Comments on the harm categories are very welcome. Please open an issue, especial
 
 Concept note and harm classification: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Future code: open source (MPL-2.0 planned).
 
-Author: Monja Jannet, PhD candidate, Dublin City University (research on AI ethics and translation).
+Author: Monja Jannet, research on AI ethics and translation.
