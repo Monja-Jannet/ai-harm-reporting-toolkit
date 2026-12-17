@@ -1,6 +1,6 @@
 # Community AI Harm Reporting (draft)
 
-> **Status: concept stage, draft v0.1 (December 2026).** This repository holds a concept note and a first draft of a harm classification. No software has been built yet. A collaboration with Fundación Kamanau has been proposed but is not confirmed.
+> **Status: concept stage, draft v0.1 (December 2026).** This repository holds a concept note and a first draft of a harm classification. No software has been built yet. I intend to approach Fundación Kamanau, Chile, as a host organisation.
 
 AI systems and neurotechnologies already harm people's rights in Latin America, but few of these harms are recorded. Global trackers rely mostly on news coverage, so the people the news rarely covers are missing: Indigenous communities, children and adolescents, people with low literacy and others in vulnerable situations.
 
@@ -11,7 +11,7 @@ This project plans an **open toolkit that lets these communities report AI and n
 | File | What it is |
 |---|---|
 | [`CONCEPT_NOTE.md`](CONCEPT_NOTE.md) | The concept note: problem, toolkit, draft harm categories, 12-month plan, roles. Includes a short summary in Spanish. |
-| [`taxonomy/harm-categories-v0.1.json`](taxonomy/harm-categories-v0.1.json) | The draft harm categories in machine-readable form, mapped to the OECD harm types, plus context fields (AI involvement, report language, channel, under-reported group). |
+| [`taxonomy/harm-categories-v0.1.json`](taxonomy/harm-categories-v0.1.json) | The draft harm categories in machine-readable form, mapped to the OECD AI Incidents and Hazards Monitor (AIM) harm types, plus context fields (AI involvement, report language, channel, under-reported group). |
 
 ## The planned toolkit
 
@@ -20,7 +20,7 @@ This project plans an **open toolkit that lets these communities report AI and n
 3. **OECD export:** maps reviewed reports to the OECD common reporting framework for AI incidents.
 4. **Guides:** for reviewers, data protection and adoption by other organisations.
 
-The pilot would run in Chile (June 2027 to May 2028), with Guatemala and Mayan-language reporting as the next step.
+The pilot is planned for Chile (June 2027 to May 2028), with expansion to other Latin American countries as the next step.
 
 ## Feedback
 
