@@ -1,6 +1,6 @@
 # Community AI Harm Reporting (draft)
 
-> **Status: concept stage, draft v0.1 (December 2026).** This repository holds a concept note and a first draft of a harm classification. No software has been built yet. I intend to approach Fundación Kamanau, Chile, as a host organisation.
+> **Status: concept stage, draft v0.1 (December 2026).** This repository holds a concept note and a first draft of a harm classification. I intend to approach Fundación Kamanau, Chile, as a host organisation.
 
 AI systems and neurotechnologies already harm people's rights in Latin America, but few of these harms are recorded. Global trackers rely mostly on news coverage, so the people the news rarely covers are missing: Indigenous communities, children and adolescents, people with low literacy and others in vulnerable situations.
 
